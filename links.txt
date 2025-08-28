@@ -1,0 +1,9 @@
+index.html = index.html
+
+about.html = Tz59sd417lF7RiiWgqs4.html
+
+service.html = Eg48qv597fW9TooJzvk6.html
+
+portfolio.html = Qx63zx674tQ7KzzXtsl3.html
+
+skill.html = Pz39sf51iN8LyyUvxr4.html
